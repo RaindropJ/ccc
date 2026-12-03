@@ -1,7 +1,7 @@
 // 청년인턴 & 청년 일경험 통합 데이터베이스 공식 모듈
-// 수집 시각: 2026-12-02 22:42:49
+// 수집 시각: 2026-12-03 22:37:07
 // 수집처: 고용24 청년 일경험(미래내일) + 공공기관 알리오/나라일터 + 메이저 NGO + 기업 CSR
-// 총 유효 공고 수: 13건
+// 총 유효 공고 수: 25건
 
 window.ALL_INTERNSHIP_POSTINGS = [
   {
@@ -458,6 +458,402 @@ window.ALL_INTERNSHIP_POSTINGS = [
     "qualification": "사회복지사 또는 직업재활사 취득자(예정자)",
     "memo": "경기 서부 거점 장애인복지관. 최신 재활 테크놀로지 경험.",
     "url": "https://welfare.net",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031170202611270001",
+    "title": "[JS통합재가복지센터] 2026 경영·사무 프로그램_7차",
+    "company": "일경험기간 26-12-21 ~ 27-01-29",
+    "institution": "일경험기간 26-12-21 ~ 27-01-29",
+    "normalizedName": "일경험기간261221270129",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031170202611270001&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "1명",
+    "location": "강원",
+    "region": "강원",
+    "regionGroup": "강원",
+    "subRegion": "전체",
+    "deadline": "2026-12-12",
+    "dday": "D-9",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-21 ~ 27-01-29 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031170202611270001&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031173202612010002",
+    "title": "[서구제일종합사회복지관(이음라운지)] 경영사무 일경험 프로그램 12-1",
+    "company": "일경험기간 26-12-21 ~ 27-02-12",
+    "institution": "일경험기간 26-12-21 ~ 27-02-12",
+    "normalizedName": "일경험기간261221270212",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031173202612010002&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "1명",
+    "location": "대구",
+    "region": "대구",
+    "regionGroup": "대구",
+    "subRegion": "전체",
+    "deadline": "2026-12-07",
+    "dday": "D-4",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-21 ~ 27-02-12 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031173202612010002&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031136202611300001",
+    "title": "[광양시 광양장애인복지관]발달장애인 맞춤형 가이드라인 구축",
+    "company": "일경험기간 26-12-12 ~ 27-02-05",
+    "institution": "일경험기간 26-12-12 ~ 27-02-05",
+    "normalizedName": "일경험기간261212270205",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 프로젝트형",
+    "workType": "프로젝트형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031136202611300001&prgmSecd=P"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "12명",
+    "location": "전남광주",
+    "region": "광주",
+    "regionGroup": "광주",
+    "subRegion": "전체",
+    "deadline": "2026-12-06",
+    "dday": "D-3",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-12 ~ 27-02-05 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031136202611300001&prgmSecd=P",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031154202611270002",
+    "title": "[원주늘봄재활주간보호센터] 일경험 인턴십 프로그램(9기)",
+    "company": "일경험기간 26-12-21 ~ 27-02-12",
+    "institution": "일경험기간 26-12-21 ~ 27-02-12",
+    "normalizedName": "일경험기간261221270212",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031154202611270002&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "2명",
+    "location": "강원",
+    "region": "강원",
+    "regionGroup": "강원",
+    "subRegion": "전체",
+    "deadline": "2026-12-06",
+    "dday": "D-3",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-21 ~ 27-02-12 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031154202611270002&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031137202611190006",
+    "title": "(훈련연계형)[남산기독교종합사회복지관] 사회복지직무 4기 일경험",
+    "company": "일경험기간 26-12-14 ~ 27-02-05",
+    "institution": "일경험기간 26-12-14 ~ 27-02-05",
+    "normalizedName": "일경험기간261214270205",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031137202611190006&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "1명",
+    "location": "대구",
+    "region": "대구",
+    "regionGroup": "대구",
+    "subRegion": "전체",
+    "deadline": "2026-12-05",
+    "dday": "D-2",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-14 ~ 27-02-05 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031137202611190006&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031137202611200002",
+    "title": "(훈련연계형) [김천시가족센터] 사회복지직무 3기 일경험",
+    "company": "일경험기간 26-12-14 ~ 27-02-05",
+    "institution": "일경험기간 26-12-14 ~ 27-02-05",
+    "normalizedName": "일경험기간261214270205",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031137202611200002&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "1명",
+    "location": "경북",
+    "region": "경북",
+    "regionGroup": "경북",
+    "subRegion": "전체",
+    "deadline": "2026-12-05",
+    "dday": "D-2",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-14 ~ 27-02-05 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031137202611200002&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031159202612010001",
+    "title": "(국취연계형)[다나은재가복지센터]경영사무 26-15차",
+    "company": "일경험기간 26-12-14 ~ 27-02-05",
+    "institution": "일경험기간 26-12-14 ~ 27-02-05",
+    "normalizedName": "일경험기간261214270205",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031159202612010001&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "2명",
+    "location": "전남광주",
+    "region": "광주",
+    "regionGroup": "광주",
+    "subRegion": "전체",
+    "deadline": "2026-12-05",
+    "dday": "D-2",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-14 ~ 27-02-05 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031159202612010001&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031137202610060001",
+    "title": "[한국지능정보사회진흥원] 사회복지직무 1기 일경험",
+    "company": "일경험기간 26-12-14 ~ 27-02-05",
+    "institution": "일경험기간 26-12-14 ~ 27-02-05",
+    "normalizedName": "일경험기간261214270205",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031137202610060001&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "1명",
+    "location": "충남",
+    "region": "충남",
+    "regionGroup": "충남",
+    "subRegion": "전체",
+    "deadline": "2026-12-05",
+    "dday": "D-2",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-14 ~ 27-02-05 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031137202610060001&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031102202611260002",
+    "title": "[강동어울림복지관] 모두가 편한 동네, 배리어프리 서비스기획 프로젝트",
+    "company": "일경험기간 26-12-21 ~ 27-02-14",
+    "institution": "일경험기간 26-12-21 ~ 27-02-14",
+    "normalizedName": "일경험기간261221270214",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 프로젝트형",
+    "workType": "프로젝트형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031102202611260002&prgmSecd=P"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "12명",
+    "location": "지역무관",
+    "region": "지역",
+    "regionGroup": "지역",
+    "subRegion": "전체",
+    "deadline": "2026-12-05",
+    "dday": "D-2",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-21 ~ 27-02-14 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031102202611260002&prgmSecd=P",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031170202611240001",
+    "title": "[사회적협동조합 내일로] 2026 경영·사무 프로그램_9차",
+    "company": "일경험기간 26-12-14 ~ 27-01-08",
+    "institution": "일경험기간 26-12-14 ~ 27-01-08",
+    "normalizedName": "일경험기간261214270108",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031170202611240001&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "2명",
+    "location": "서울",
+    "region": "서울",
+    "regionGroup": "서울",
+    "subRegion": "전체",
+    "deadline": "2026-12-05",
+    "dday": "D-2",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-14 ~ 27-01-08 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031170202611240001&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031170202611200001",
+    "title": "[춘천북부노인복지관] 2026 경영·사무 프로그램_5차",
+    "company": "일경험기간 26-12-14 ~ 27-01-29",
+    "institution": "일경험기간 26-12-14 ~ 27-01-29",
+    "normalizedName": "일경험기간261214270129",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031170202611200001&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "2명",
+    "location": "강원",
+    "region": "강원",
+    "regionGroup": "강원",
+    "subRegion": "전체",
+    "deadline": "2026-12-05",
+    "dday": "D-2",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-14 ~ 27-01-29 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031170202611200001&prgmSecd=I",
+    "verified": true
+  },
+  {
+    "id": "yw-PG0031152202611200002",
+    "title": "[화성시글로벌청소년센터] 청년 일경험 지원사업 12-3",
+    "company": "일경험기간 26-12-14 ~ 27-01-22",
+    "institution": "일경험기간 26-12-14 ~ 27-01-22",
+    "normalizedName": "일경험기간261214270122",
+    "programType": "고용24 일경험",
+    "programTypeLabel": "🌱 고용24 인턴형",
+    "workType": "인턴형",
+    "source": "yw_work24",
+    "sourcePlatform": "고용24 청년 일경험 (미래내일)",
+    "sources": [
+      {
+        "platform": "고용24 일경험",
+        "badge": "고용24 일경험 ↗",
+        "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031152202611200002&prgmSecd=I"
+      }
+    ],
+    "allowance": "주당 35만원 (월 최대 140만원) 청년 참여수당 및 직무역량 강화비",
+    "period": "주 25시간 (1일 5시간) / 총 12주~16주 일경험",
+    "recruits": "1명",
+    "location": "경기",
+    "region": "경기",
+    "regionGroup": "경기",
+    "subRegion": "전체",
+    "deadline": "2026-12-05",
+    "dday": "D-2",
+    "duty": "사회복지·지역사회서비스·행정지원",
+    "qualification": "만 15세 이상 ~ 34세 이하 미취업 청년 (사회복지 전공자/관심자 우대)",
+    "memo": "고용노동부 미래내일 일경험 사업 공식 프로그램. 사전직무교육 이수 후 일경험기간 26-12-14 ~ 27-01-22 현장실무 투입.",
+    "url": "https://yw.work24.go.kr/d/a/selectItrnPrjtEsgPrgmDtal.do?untyPrgmCtn=PG0031152202611200002&prgmSecd=I",
     "verified": true
   }
 ];
