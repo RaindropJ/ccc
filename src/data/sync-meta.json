@@ -1,19 +1,19 @@
 {
   "status": "success",
-  "timestamp": "2026.12.06 06:00",
-  "last_sync": "2026-12-06 02:02:13",
+  "timestamp": "2026.12.07 06:00",
+  "last_sync": "2026-12-07 02:14:17",
   "counts": {
-    "practicum": 169,
+    "practicum": 203,
     "residency": 284,
     "hospital_jobs": 35,
     "youth_internships": 13,
     "internships": 13,
     "ngo_csr": 35,
-    "work24_jobs": 323,
-    "total_jobs": 386,
-    "regular_jobs": 349,
-    "contract_jobs": 37,
+    "work24_jobs": 484,
+    "total_jobs": 532,
+    "regular_jobs": 488,
+    "contract_jobs": 43,
     "duplicates_removed": 0,
-    "expired_purged": 407
+    "expired_purged": 422
   }
 }
