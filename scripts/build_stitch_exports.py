@@ -3,7 +3,7 @@
 Google Stitch 디자인 연동 전용 단일 통합 HTML 생성기 (모바일 UI 우선 + 반응형 토글 + Pre-baked DOM + Modern Web UX/ARIA)
 - 출력 파일: stitch_portal_viewer.html (단일 통합 파일)
   1) 18대 분야·시설 및 사회안전망 도감 (중앙정부 법정분야 39 + 민간·사회적경제·종교 6 = 45개 체계)
-  2) 3단계 위계 도감 & 바텀시트 인스펙터 (18대 분야 · 219개 단위서비스)
+  2) 3단계 위계 도감 & 바텀시트 인스펙터 (18대 분야 · 231개 단위서비스)
   3) 공식 지침서 마스터 아카이브 (70종 순수 PDF 정본 · 18,556면)
 
 모든 데이터·컨트롤러·사전 렌더링(Pre-baked) DOM을 100% 인라인 임베딩하여
@@ -464,7 +464,7 @@ def assemble_html_files():
                 </button>
                 <button type="button" id="tab-btn-hierarchy" role="tab" aria-selected="false" aria-controls="view-hierarchy" tabindex="-1" onclick="window.showView('hierarchy')" class="px-2.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 cursor-pointer text-slate-600 hover:text-slate-900 whitespace-nowrap">
                     <span>🌳 위계도감</span>
-                    <span class="px-1.5 py-0.2 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-num">219</span>
+                    <span class="px-1.5 py-0.2 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-num">231</span>
                 </button>
                 <button type="button" id="tab-btn-archive" role="tab" aria-selected="false" aria-controls="view-archive" tabindex="-1" onclick="window.showView('archive')" class="px-2.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-semibold transition flex items-center gap-1 cursor-pointer text-slate-600 hover:text-slate-900 whitespace-nowrap">
                     <span>📁 아카이브</span>
@@ -485,7 +485,7 @@ def assemble_html_files():
     </main>
 
     <footer class="no-print bg-white border-t border-slate-200 py-5 text-center text-[11px] text-slate-400">
-        Google Stitch Design Template · 18대 분야·시설(45) ⇄ 3단계 위계(219) ⇄ 공식 지침서 아카이브(70종)
+        Google Stitch Design Template · 18대 분야·시설(45) ⇄ 3단계 위계(231) ⇄ 공식 지침서 아카이브(70종)
     </footer>
 
     <script>
@@ -739,7 +739,7 @@ async def prebake_and_verify():
             assert check["fieldsCards"] == 39, f"Expected 39 fields cards, got {check['fieldsCards']}"
             assert check["civilCards"] == 6, f"Expected 6 civil cards, got {check['civilCards']}"
             assert check["hierDomains"] == 18, f"Expected 18 domain cards, got {check['hierDomains']}"
-            assert check["hierItems"] == 219, f"Expected 219 items, got {check['hierItems']}"
+            assert check["hierItems"] == 231, f"Expected 231 items, got {check['hierItems']}"
             assert check["arcCards"] == 70, f"Expected 70 archive cards, got {check['arcCards']}"
 
             # 3. Interactive tabs, WAI-ARIA state transitions, bottom-sheet inspector, archive filter/modal, deep-links, viewport toggle
@@ -842,6 +842,11 @@ async def prebake_and_verify():
                 document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
                 const tocClosedOnEscAria = attr('toc-drawer', 'aria-hidden');
 
+                // New specialized center cross-link check (아동·청소년정신건강복지센터)
+                window.jumpToFacilityHierarchy('아동·청소년정신건강복지센터', '정신건강증진시설 · 센터');
+                const childYouthMentalVisible = document.querySelectorAll('.mobile-hierarchy-item:not(.hidden)').length;
+                window.showView('fields');
+
                 // Viewport toggle check
                 window.setStitchViewportMode('desktop');
                 const deskMode = !document.body.classList.contains('stitch-mobile-mode');
@@ -892,6 +897,7 @@ async def prebake_and_verify():
                     tocBookmarksPressed,
                     tocBookmarksEmpty,
                     tocClosedOnEscAria,
+                    childYouthMentalVisible,
                     deskMode,
                     deskPressed,
                     mobPressedInDesk,
@@ -942,6 +948,7 @@ async def prebake_and_verify():
             assert portal_test["tocBookmarksPressed"] == "true"
             assert portal_test["tocBookmarksEmpty"] is False, "Bookmarks tab in default TOC drawer showed empty state"
             assert portal_test["tocClosedOnEscAria"] == "true"
+            assert portal_test["childYouthMentalVisible"] >= 1, f"Expected 아동·청소년정신건강복지센터 nodes >= 1, got {portal_test['childYouthMentalVisible']}"
             assert portal_test["deskMode"] is True
             assert portal_test["deskPressed"] == "true"
             assert portal_test["mobPressedInDesk"] == "false"

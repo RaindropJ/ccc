@@ -1,7 +1,7 @@
 /**
  * 대한민국 사회복지 현장 나침반 - 공식 지침서 마스터 아카이브 (70종 순수 PDF 정본)
  * - 중앙행정기관 62종 + 민간 제3섹터·사회적경제·종교공익 8종 (총 70종 18,556면)
- * - 18대 분야·시설 도감(45) ⇄ 3단계 위계도감(219) ⇄ 공식 지침서(70) 1:1 양방향 딥링킹
+ * - 18대 분야·시설 도감(45) ⇄ 3단계 위계도감(231) ⇄ 공식 지침서(70) 1:1 양방향 딥링킹
  * - 전 파일 Google Drive 클라우드 정본 1:1 연동 (PDF 배지 클릭 시 즉시 다운로드)
  * - Excel (.csv) · 클립보드 (TSV) · A4 가로 표 인쇄 완비
  */
@@ -485,7 +485,7 @@
                                 </div>
                                 <h1 class="text-3xl font-black text-primary tracking-tight">공식 지침서 아카이브 70종 마스터 통합표</h1>
                                 <p class="text-sm text-on-surface-variant leading-relaxed">
-                                    상단 탭 1(45개 시설체계) · 탭 2(219개 위계도감)와 동일한 <strong class="text-slate-900">9대 원클릭 부처·섹터 필터</strong> 및 <strong class="text-slate-900">6단계 소속계통-소관기관 체계</strong>로 각 부처·공공기관의 최신 공식 사업안내 PDF 원문을 Google Drive에서 즉시 열람·다운로드합니다.
+                                    상단 탭 1(45개 시설체계) · 탭 2(231개 위계도감)와 동일한 <strong class="text-slate-900">9대 원클릭 부처·섹터 필터</strong> 및 <strong class="text-slate-900">6단계 소속계통-소관기관 체계</strong>로 각 부처·공공기관의 최신 공식 사업안내 PDF 원문을 Google Drive에서 즉시 열람·다운로드합니다.
                                 </p>
                             </div>
 
